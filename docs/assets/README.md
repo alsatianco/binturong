@@ -1,8 +1,18 @@
 # Launch assets
 
+## README overview media
+
+- [Overview poster](binturong-poster-16x9.png): 1920 × 1080 lead image showing the Home dashboard and the app's headline features.
+- [README demo](binturong-readme.gif): 1200 × 760 animation demonstrating suggested tools for pasted input.
+
+These supplied assets are used in the repository README. The release capture
+instructions below describe the older assets retained alongside them.
+
+## October 2026 release capture
+
 Captured October 3, 2026 for Binturong v0.1.2 using synthetic order-service data.
 
-- [Home screenshot](home.png): the current welcome dashboard; lead screenshot, website hero, and video poster.
+- [Home screenshot](home.png): the welcome dashboard from this release capture, retained for the website hero and video poster.
 - [JSON screenshot](json-format.png): format a compact API/configuration object.
 - [Pipeline screenshot](pipeline.png): JSON Format/Validate → JSON to YAML Converter, saved as a chain.
 - [README GIF](workflow.gif) and [MP4](workflow.mp4): the same 103-second walkthrough, starting on Home. Each interaction stays visible for at least five seconds; Home and results stay visible for ten seconds.

@@ -13,7 +13,7 @@ languages uses the network.
 Free and open source · [MIT](LICENSE) · macOS (Apple Silicon/Intel), Windows x64,
 Linux x86_64
 
-![Binturong Home dashboard with its welcome screen, content input, popular tools, and tool groups](docs/assets/home.png)
+![Binturong: 134 developer tools in one desktop app, with offline processing, no telemetry, and a free and open source license](docs/assets/binturong-poster-16x9.png)
 
 ## Install
 
@@ -102,6 +102,8 @@ Use JWT Debugger to inspect a header, payload, and expiration. It decodes tokens
 it does **not** verify signatures. Use Base64 String Encode/Decode or URL
 Encode/Decode for their respective conversions. The command palette's **detect**
 field suggests tools for text you enter.
+
+![Animated Binturong demo showing how pasted text suggests tools for JWTs, timestamps, cron expressions, colors, and SQL](docs/assets/binturong-readme.gif)
 
 ### Use the same tools in a terminal
 
