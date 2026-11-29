@@ -185,6 +185,10 @@ for storage locations, deletion, and limits.
 If Binturong saves you time, a [GitHub star](https://github.com/alsatianco/binturong)
 or a [coffee](https://www.alsatian.co/p/coffee.html) helps support the project.
 
+## About the author
+
+Binturong is made by Duc Nguyen. His personal notebook, [Alsatian](https://alsatian.co/about), collects interesting links and thoughts on technology and other interests.
+
 ## Prerequisites
 
 | Tool | Version | Notes |
